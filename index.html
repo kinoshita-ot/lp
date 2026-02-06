@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家計と心の再建｜精神科作業療法士 木下信一</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F7F4EE;
+            --main-text: #2E2E2E;
+            --sub-text: #6B6B6B;
+            --accent-green: #6FAF9B;
+            --white: #FFFFFF;
+            --border-color: #CFE3D6;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--main-text);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* ファーストビュー */
+        .hero {
+            padding: 80px 20px;
+            text-align: left;
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            min-height: 60vh;
+        }
+
+        .hero-content {
+            flex: 1;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: var(--sub-text);
+            font-size: 1.1rem;
+            margin-bottom: 0;
+        }
+
+        /* セクション共通 */
+        section {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--border-color);
+            display: inline-block;
+            width: 100%;
+            padding-bottom: 10px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* 共感パート */
+        .check-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .check-item::before {
+            content: "□";
+            margin-right: 15px;
+            color: var(--accent-green);
+            font-weight: bold;
+        }
+
+        /* 免罪ロジック */
+        .munsai {
+            border-left: 4px solid var(--accent-green);
+            padding-left: 20px;
+            margin: 40px 0;
+            font-style: italic;
+        }
+
+        /* プロフィール */
+        .profile-box {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            background: #EFE8DD;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        /* CTAボタン */
+        .cta-area {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: var(--white);
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 6px 20px rgba(111, 175, 155, 0.4);
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+        }
+
+        .cta-note {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--sub-text);
+        }
+
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; padding: 40px 20px; }
+            .hero h1 { font-size: 1.6rem; }
+            h2 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>頑張っているのに、なぜか心がすり減っていく。<br>それはあなたのせいではありません。</h1>
+            <p>精神科で18年。責めずに、静かに、今の状態を見立てます。</p>
+        </div>
+    </header>
+
+    <section>
+        <h2>こんな状態、続いていませんか？</h2>
+        <div class="card">
+            <div class="check-item">食費や光熱費が上がり、「来月大丈夫か」と不安になる</div>
+            <div class="check-item">お金の不安で、子どもに強く当たってしまい後悔する</div>
+            <div class="check-item">考えなきゃと思うほど、数字を見るのが怖くなる</div>
+            <div class="check-item">夫婦でお金の話をすると、空気が重くなる</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>あなたが悪いのではない理由</h2>
+        <div class="munsai">
+            「不安が強い人ほど、脳のエネルギーが枯渇し、正しい判断ができなくなります。今のあなたは、ただ疲れ切っているだけ。性格のせいではなく、生活の『配置』が合っていないだけなんです。」
+        </div>
+        <p>18年の作業療法士の経験から断言できます。解決すべきは、意志の力ではなく、生活の動線です。</p>
+    </section>
+
+    <section>
+        <h2>家計を再建した人が、最初にやったこと</h2>
+        <p>それは、無理な節約でも、リスクのある投資でもありませんでした。</p>
+        <div class="card" style="background: var(--accent-green); color: white;">
+            <strong>「毎月の判断を減らす、環境の調整」</strong>
+        </div>
+        <p>特に、家計と感情のノイズになっている「スマホ代」という重荷を下ろすこと。ここからすべてが好転し始めます。</p>
+    </section>
+
+    <section>
+        <h2>信頼の根拠：木下信一の物語</h2>
+        <div class="profile-box">
+            <div>
+                <strong>精神科作業療法士（18年）</strong><br>
+                私自身も、家族の闘病（癌・脳腫瘍）を支えながら、副業迷子で300万円を失いました。絶望の中で気づいたのは、稼ぐことより「整える」ことの大切さでした。
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-area">
+        <p>決断は不要です。まずはあなたの「現在地」を静かに知ることから。</p>
+        <a href="https://line.me/ti/p/5whL_WE1Vb" class="cta-button">無料アセスメント結果を受け取る</a>
+        <span class="cta-note">※売り込みや強引な勧誘は一切ありません。</span>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; font-size: 0.8rem; color: var(--sub-text);">
+        &copy; 2026 木下信一｜お繋ぎ隊プロジェクト
+    </footer>
+
+</body>
+</html>
